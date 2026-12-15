@@ -36,6 +36,16 @@
 #endif
 #define ENCODER_DIRECTION_FLIP
 
+/* Mouse keys (Kinetic mode - TrackPoint-like quadratic ramp, instant stop) */
+#define MK_KINETIC_SPEED
+#define MOUSEKEY_DELAY 10
+#define MOUSEKEY_INTERVAL 10
+#define MOUSEKEY_MOVE_DELTA 16
+#define MOUSEKEY_INITIAL_SPEED 100
+#define MOUSEKEY_BASE_SPEED 3000
+#define MOUSEKEY_WHEEL_INITIAL_MOVEMENTS 8
+#define MOUSEKEY_WHEEL_BASE_MOVEMENTS 24
+
 
 #define RGBLIGHT_SLEEP
 //
